@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Warna ketika tombol ditekan -->
+    <item android:state_pressed="true" android:color="#3A7BD5"/>
+
+    <!-- Warna ketika tombol sedang fokus (misalnya pakai tab atau cursor) -->
+    <item android:state_focused="true" android:color="#2E86C1"/>
+
+    <!-- Warna default ketika tombol tidak ditekan -->
+    <item android:color="#1565C0"/>
+</selector>

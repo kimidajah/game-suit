@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">Game Suit Basic</string>
+    <string name="title_text">Input your Name</string>
+    <string name="hint_name">Your name...</string>
+    <string name="button_say_hello">Say Hello</string>
+    <string name="default_result"></string>
+    <string name="message_hello">Hello %1$s, my name is Muhammad Hilman Nur Hakim, developer this app.</string>
+    <string name="message_empty_name">Please input your name.</string>
+
+    <!-- Game Batu Gunting Kertas -->
+    <string name="title_game">Game Batu Gunting Kertas</string>
+    <string name="player_label">Kamu</string>
+    <string name="computer_label">Komputer</string>
+    <string name="vs_text">VS</string>
+    <string name="choose_prompt">Pilih untuk bermain!</string>
+    <string name="batu_text">Batu</string>
+    <string name="gunting_text">Gunting</string>
+    <string name="kertas_text">Kertas</string>
+
+    <string name="result_image">Gambar hasil permainan</string>
+
+    <!-- Array nama -->
+    <string-array name="nama_array">
+        <item>Muhamad</item>
+        <item>Hilman</item>
+        <item>Nur</item>
+        <item>Hakim</item>
+    </string-array>
+</resources>

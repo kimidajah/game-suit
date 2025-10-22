@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Integer tunggal -->
+    <integer name="max_value">10</integer>
+
+    <!-- Boolean -->
+    <bool name="is_feature_enabled">true</bool>
+
+    <!-- Array integer -->
+    <integer-array name="lucky_numbers">
+        <item>7</item>
+        <item>14</item>
+        <item>21</item>
+        <item>28</item>
+    </integer-array>
+
+    <!-- Warna button -->
+    <color name="button_red">#F44336</color>
+    <color name="button_blue">#2196F3</color>
+
+</resources>

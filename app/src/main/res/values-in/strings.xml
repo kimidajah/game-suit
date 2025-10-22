@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Belajar-android-dasar</string>
+    <string name="title_text">Masukkan Nama Anda</string>
+    <string name="hint_name">Nama Anda...</string>
+    <string name="button_say_hello">ucapkan halo</string>
+    <string name="default_result"></string>
+    <string name="message_hello">Halo %1$s, saya Hilman, developer aplikasi ini.</string>
+    <string name="message_empty_name">Silakan masukkan nama terlebih dahulu.</string>
+
+</resources>
